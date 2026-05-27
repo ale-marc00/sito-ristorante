@@ -1,0 +1,541 @@
+body {
+    display: flex;
+    margin-top: 15px;
+    justify-content: center;
+    background-image: url("images/sfondo.jpg");
+}
+.caption {
+    color: #311608;
+}
+.wrapped {
+    border: solid, black, 3px;
+    display: flex;
+    width: 940px;
+    flex-direction: column;
+    height: 1125px;
+}
+.logocontainer {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    /*margin: 20px auto 20px auto;
+    justify-content: center;*/
+    align-items: center;
+}
+.logo img {
+    width: 940px;
+    height: auto;
+}
+header {
+    width: 940px;
+}
+.navbar {
+    margin-top: 0;
+    cursor: pointer;
+    width: 940px;
+    background-color: #bb8032;
+}
+.ch {
+    text-decoration: none;
+    color: white;
+}
+.unav {
+    color: white;
+    list-style-type: none;
+    display: inline-flex;
+    flex-direction: row;
+    gap: 20px;
+}
+a:hover {
+    color: #311608;
+}
+.home {
+    background-color: #fdf0d0;
+    height: 900px;
+    display: flex;
+}
+.home1 {
+    overflow-y: auto;
+    background-color: #fdf0d0;
+    height: 840px;
+    border-right: 2px solid #311608;
+    width: 80%;
+    color: #311608;
+}
+.home2 {
+    background-color: #fdf0d0;
+    height: 840px;
+    border-right: 2px solid #311608;
+    width: 80%;
+    color: #311608;
+}
+.hfigure {
+    padding: 5px;
+    border-radius: 10px;
+    width: 280px;
+    height: 320px;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid #311608;
+    box-shadow: 0 4px 10px #311608;
+    transition: transform 0.3s ease;
+}
+.hfigure:hover {
+    transform: scale(1.02);
+}
+.caption {
+    text-align: center;
+}
+.hfigure img {
+    border-radius: 10px;
+    width: 280px;
+    height: 280px;
+}
+.luogo {
+    color: #241309;
+    /* padding: 5px;
+    border: 3px solid #311608; */
+    display: flex;
+    flex-direction: row;
+    /*justify-content: center;*/
+    align-items: center;
+    margin: 20px;
+    height: 350px;
+    border-radius: 2%;
+    /*background-color: #bb8032;*/
+}
+.testo {
+    display: flex;
+    flex-direction: column;
+    align-items: top;
+    width: 100%;
+    height: 100%;
+    text-align: justify;
+    margin-right: 40px;
+}
+.testo1 {
+    display: flex;
+    flex-direction: column;
+    align-items: top;
+    width: 100%;
+    height: 100%;
+    text-align: justify;
+    margin-left: 40px;
+}
+.testo h3 {
+    text-align: left;
+}
+aside {
+    float: left;
+    margin-right: 20px;
+    padding-left: 20px;
+}
+
+.service {
+    color: #311608;
+}
+
+.servizio {
+    padding: 9px;
+    color: #311608;
+    width: 200px;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: background-color 0.3s ease;
+}
+
+.servizixxx {
+    margin: 0;
+}
+
+.servizi-cont {
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    padding-top: 0;
+    transform: translateY(-8px);
+    transition: max-height 0.8s ease, opacity 0.7s ease, padding-top 0.7s ease, transform 0.7s ease;
+}
+
+.servizio:hover .servizi-cont {
+    max-height: 200px;
+    opacity: 1;
+    padding-top: 8px;
+    transform: translateY(0);
+    transition: max-height 1.2s ease, opacity 1s ease, padding-top 1s ease, transform 1s ease;
+}
+.servizio:hover {
+    background-color: #bb8032;
+    box-shadow: 0 5px 10px #bb8032;
+}
+.mimg {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    display: block;
+    border-radius: 10px;
+}
+.mpiatto {
+    display: flex;
+    flex-direction: row;
+    border: 2px solid #311608;
+    border-radius: 10px;
+    margin: 10px;
+    box-shadow: 0 4px 10px #311608;
+    transition: transform 0.3s ease;
+}
+.mpiatto:hover {
+    transform: scale(1.01);
+}
+.galleria {
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.galleria h2 {
+    margin-bottom: 20px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    box-shadow: 0 4px 10px #311608;
+    border-radius: 12px;
+    transition: transform 0.7s ease;
+}
+
+.gallery-grid img:hover {
+    transform: scale(2);
+}
+footer {
+    background-color: #bb8032;
+    color: #311608;
+    padding: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.tit {
+    margin: 30px;
+}
+.rec {
+    color: #311608;
+    list-style-type: disc;
+    padding-left: 20px;
+    text-decoration: none;
+}
+.rec li {
+    text-decoration: none;
+    display: list-item;
+    color: #311608;
+    margin-bottom: 8px;
+}
+.rec u {
+    text-decoration: none;
+}
+.recapiti {
+    margin: 30px;
+    border: 2px solid #311608;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px #311608;
+    transition: transform 0.3s ease;
+}
+.recapiti1 {
+    margin: 28px;
+    border: 2px solid #311608;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px #311608;
+}
+.recapiti2 {
+    margin: 30px;
+    margin-right: 0px;
+    width: 180px;
+    height: 280px;
+    border: 2px solid #311608;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px #311608;
+}
+.recapiti3 {
+    margin: 30px;
+    overflow-y: auto;
+    border: 2px solid #311608;
+    padding: 5px;
+    width: 372px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px #311608;
+}
+.recapiti:hover {
+    transform: scale(1.02);
+}
+.am {
+    text-decoration: none;
+    color: #311608;
+}
+figure {
+    display: flex;
+    justify-content: center;
+}
+.ipiatti {
+    justify-content: center;
+    /* width: 300px; */
+    height: 300px;
+    /* object-fit: cover; */
+    display: block;
+    border-radius: 10px;
+}
+p {
+    text-align: justify;
+}
+.firma {
+    text-align: right;
+}
+footer p {
+    margin: 0;
+}
+.navbox {
+    padding: 10px;
+    border: 2px solid #311608;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px #311608;
+    transition: transform 0.3s ease;
+}
+.navbox:hover {
+    transform: scale(1.02);
+    color: #311608;
+}
+h2 {
+    text-align: center;
+}
+input {
+    border-radius: 5px;
+    border: 2px solid #311608;
+}
+textarea {
+    border-radius: 5px;
+    border: 2px solid #311608;
+}
+input:focus {
+    outline: none;
+    border: 3px solid #311608;
+}
+textarea:focus {
+    outline: none;
+    border: 3px solid #311608;
+}
+button {
+    border-radius: 5px;
+    border: 2px solid #311608;
+}
+.recenzioni {
+    display: flex;
+    flex-direction: row;
+    gap: 0px;
+    height: 690px;
+}
+iframe {
+    width: 200px;
+    height: 400px;
+}
+rb {
+    margin: 5px;
+    border: 2px solid #311608;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px #311608;
+    transition: transform 0.3s ease;
+}
+.recapiti3::-webkit-scrollbar {
+    width: 12px;
+}
+
+.recapiti3::-webkit-scrollbar-track {
+    background: transparent;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.recapiti3::-webkit-scrollbar-thumb {
+    background: #311608;
+    height: 30px;
+    border-radius: 999px;
+    border: 2px solid #f5f5f5;
+}
+.home1::-webkit-scrollbar {
+    width: 12px;
+}
+
+.home1::-webkit-scrollbar-track {
+    background: transparent;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.home1::-webkit-scrollbar-thumb {
+    background: #311608;
+    height: 30px;
+    border-radius: 999px;
+    border: 2px solid #f5f5f5;
+}
+.recapiti h2 {
+    color: #5c3a21;
+}
+
+#form-ordine {
+    margin-top: 20px;
+}
+
+.prodotto-ordine {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 10px;
+    border-bottom: 1px dashed #d2b48c;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+}
+
+.nome-prodotto {
+    font-weight: bold;
+    font-size: 1.1em;
+    color: #4a3b32;
+}
+
+.prezzo {
+    color: #8c7a6b;
+    font-size: 0.9em;
+    margin-top: 4px;
+}
+
+.pulsanti {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-meno {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 1px solid #8b3a2b;
+    background: #fff;
+    color: #8b3a2b;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-piu {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 1px solid #8b3a2b;
+    background: #8b3a2b;
+    color: #fff;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.quantita {
+    font-weight: bold;
+    min-width: 20px;
+    text-align: center;
+    color: #4a3b32;
+}
+
+.totale {
+    margin-top: 30px;
+    text-align: right;
+    font-size: 1.3em;
+    font-weight: bold;
+    color: #4a3b32;
+}
+
+.box-invia {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.btn-invia {
+    padding: 12px 30px;
+    background-color: #8b3a2b;
+    color: #fff;
+    border: none;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background 0.3s;
+    border-radius: 4px;
+    font-weight: bold;
+}
+.carrello h2 {
+    color: #5c3a21;
+    margin-bottom: 20px;
+}
+
+.lista-carrello {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.lista-carrello li {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px dashed #d2b48c;
+    font-size: 0.95em;
+    color: #4a3b32;
+}
+
+.lista-carrello .nome {
+    font-weight: bold;
+}
+
+.lista-carrello .dettaglio {
+    color: #8c7a6b;
+}
+
+.totale-lato {
+    margin-top: 20px;
+    text-align: right;
+    font-size: 1.2em;
+    color: #4a3b32;
+}
+
+.carrello .vuoto {
+    color: #8c7a6b;
+    font-style: italic;
+}
+.box-azzera {
+    margin-top: 25px;
+    text-align: right;
+}
+
+.btn-azzera {
+    padding: 8px 16px;
+    background-color: #fff;
+    color: #8b3a2b;
+    border: 1px solid #8b3a2b;
+    font-size: 0.95em;
+    cursor: pointer;
+    transition: background 0.3s;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.btn-azzera:hover {
+    background-color: #fdfaf7;
+}
